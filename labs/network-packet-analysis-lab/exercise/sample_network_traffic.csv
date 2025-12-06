@@ -1,0 +1,6 @@
+timestamp,src_ip,dst_ip,protocol,info
+2025-01-10T09:58:01,192.168.1.10,8.8.8.8,ICMP,ICMP Echo (ping) request
+2025-01-10T09:58:01,8.8.8.8,192.168.1.10,ICMP,ICMP Echo Reply
+2025-01-10T09:58:05,192.168.1.10,93.184.216.34,HTTP,GET /index.html Host: www.example.com
+2025-01-10T09:58:06,192.168.1.10,1.1.1.1,DNS,Query for: example.com
+2025-01-10T09:58:07,192.168.1.10,203.0.113.5,HTTP,POST /api/upload Host: api.example.net

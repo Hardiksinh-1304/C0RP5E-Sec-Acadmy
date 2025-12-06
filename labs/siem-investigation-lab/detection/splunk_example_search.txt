@@ -1,0 +1,5 @@
+# Example Splunk search (using inputcsv for lab)
+| inputcsv authentication_logs.csv 
+| where username="alice" 
+| stats count(eval(status=="FAILED")) as failed_count, earliest(timestamp) as first_time, latest(timestamp) as last_time by source_ip 
+| where failed_count >= 5 AND (_time(last_time) - _time(first_time)) < 60
